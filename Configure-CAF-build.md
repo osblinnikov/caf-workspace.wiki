@@ -11,7 +11,7 @@ The configure script has a lot of options which help you to customize your build
 * `--generator=GENERATOR` set CMake generator. No analogue in SNocs now, for building in IDE you need to create `Makefiles project` type and specify the build arguments.
 * `--build-type=TYPE` set CMake build type (Default: `RelWithDebInfo`). 
  * `Debug` debugging flags enabled
-  * `configuration=Debug` **in SNocs**
+  ** `configuration=Debug` **in SNocs**
  * `MinSizeRel` minimal output size
   * `configuration=Debug cflag=-Os` **in SNocs**
  * `Release` optimizations on, debugging off
