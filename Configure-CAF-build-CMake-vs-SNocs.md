@@ -1,4 +1,4 @@
-The configure script has a lot of options which help you to customize your build. This is the list of all configure options available in CMake and their analogues in SNocs
+The configure script has a lot of options which help you to customize your build. This is the list of all configure options available in CMake and their analogues in SNocs (configuration options for CMake can be found [here](https://github.com/actor-framework/actor-framework/wiki/Configure-options))
 
 * [[Build Options| Configure options#build-options]]
 * [[Installation Directories | Configure options#installation-directories]]
