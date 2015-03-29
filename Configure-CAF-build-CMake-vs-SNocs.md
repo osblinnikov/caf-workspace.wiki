@@ -1,4 +1,4 @@
-The configure script has a lot of options which help you to customize your build. This is the list of all configure options available in CMake and their analogues with SNocs
+The configure script has a lot of options which help you to customize your build. This is the list of all configure options available in CMake and their analogues in SNocs
 
 * [[Build Options| Configure options#build-options]]
 * [[Installation Directories | Configure options#installation-directories]]
