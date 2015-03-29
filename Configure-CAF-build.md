@@ -74,13 +74,20 @@ The configure script has a lot of options which help you to customize your build
 
 ### Debugging
 * `--with-runtime-checks` build with requirement checks at runtime
+ * `define=CAF_ENABLE_RUNTIME_CHECKS` in SNocs
 * `--with-log-level=LVL` build with debugging output
  * `ERROR`
+  * `define="CAF_LOG_LEVEL=0" define="LOG_LEVEL_STR=\"ERROR\""` in SNocs
  * `WARNING`
+  * `define="CAF_LOG_LEVEL=1" define="LOG_LEVEL_STR=\"WARNING\""` in SNocs
  * `INFO`
+  * `define="CAF_LOG_LEVEL=2" define="LOG_LEVEL_STR=\"INFO\""` in SNocs
  * `DEBUG`
+  * `define="CAF_LOG_LEVEL=3" define="LOG_LEVEL_STR=\"DEBUG\""` in SNocs
  * `TRACE`
+  * `define="CAF_LOG_LEVEL=4" define="LOG_LEVEL_STR=\"TRACE\""` in SNocs
 * `--with-address-sanitizer` build with address sanitizer if available
+  * `cflag=-fsanitize=address cflag=-fno-omit-frame-pointer` in SNocs
 
 ### Benchmark Suite Options
 * `--with-javac=File` path to java compiler
