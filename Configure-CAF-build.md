@@ -25,7 +25,7 @@ The configure script has a lot of options which help you to customize your build
 * `--lib-dir=DIR` library directory (Default: `build/lib`)
   * `SNOCS_INSTALL_LIB_PATH` environment variable **in SNocs** (Default: `build/lib`)
 * `--with-clang=FILE` path to clang++ executable
-  * The support is coming **in SNocs**
+  * **The support is coming in SNocs**
 * `--with-gcc=FILE` path to g++ executable
   * `compiler=FILE` **in SNocs**
 * `--dual-build` build using both gcc and clang
@@ -37,7 +37,7 @@ The configure script has a lot of options which help you to customize your build
 * `--more-warnings` enables most of Clang's/GCC's warning flags
   * exactly the same flag available **in SNocs**
 * `--no-compiler-check` disable compiler version check
-  * not implemented **in SNocs**
+  * **not implemented in SNocs**
 * `--warnings-as-errors` enables `-Werror`
  * exactly the same flag available **in SNocs**
 
@@ -46,7 +46,7 @@ The configure script has a lot of options which help you to customize your build
  * **for SNocs** set the `SNOCS_INSTALL_BIN_PATH` and `SNOCS_INSTALL_LIB_PATH` environment variables
 ### Optional Features
 * `--enable-perftools` build with Google perftools
- * Support is coming **in SNocs**
+ * **Support is coming in SNocs**
 
 ### Disable Features
 * `--no-memory-management` build without memory management
@@ -96,3 +96,4 @@ The configure script has a lot of options which help you to customize your build
 * `--with-erlc=FILE` path to erlc executable
 * `--with-charmc=FILE` path to charm++ compiler
 * `--with-salsa=FILE` path to salsa compiler
+**No benchmarks implemented in SNocs build**
