@@ -13,31 +13,31 @@ The configure script has a lot of options which help you to customize your build
  * `Debug` debugging flags enabled
    * `configuration=Debug` **in SNocs**
  * `MinSizeRel` minimal output size
-  * `configuration=Debug cflag=-Os` **in SNocs**
+   * `configuration=Debug cflag=-Os` **in SNocs**
  * `Release` optimizations on, debugging off
-  * `configuration=Release cflag=-O3` **in SNocs**
+   * `configuration=Release cflag=-O3` **in SNocs**
  * `RelWithDebInfo` release flags plus debugging
-  * `configuration=Debug cflag=-O2` **in SNocs**
+   * `configuration=Debug cflag=-O2` **in SNocs**
 * `--build-dir=DIR` place build files in given directory (Default: `build`)
- * In SNocs all object files stored in separated `*.tmp` directories along with the source code
+  * **In SNocs** all object files stored in separated `*.tmp` directories along with the source code
 * `--bin-dir=DIR` executable directory (Default: `build/bin`)
- * `SNOCS_INSTALL_BIN_PATH` environment variable in SNocs (Default: `build/bin`)
+  * `SNOCS_INSTALL_BIN_PATH` environment variable **in SNocs** (Default: `build/bin`)
 * `--lib-dir=DIR` library directory (Default: `build/lib`)
- * `SNOCS_INSTALL_LIB_PATH` environment variable in SNocs (Default: `build/lib`)
+  * `SNOCS_INSTALL_LIB_PATH` environment variable **in SNocs** (Default: `build/lib`)
 * `--with-clang=FILE` path to clang++ executable
- * The support is coming **in SNocs**
+  * The support is coming **in SNocs**
 * `--with-gcc=FILE` path to g++ executable
- * `compiler=FILE` **in SNocs**
+  * `compiler=FILE` **in SNocs**
 * `--dual-build` build using both gcc and clang
- * execute the build twice with gcc and clang compilers **in SNocs**
+  * execute the build twice with gcc and clang compilers **in SNocs**
 * `--build-static` build as static and shared library
- * by default the build is static `shared=0` **in SNocs**, to get also shared libs execute snocs with `shared=1`
+  * by default the build is static `shared=0` **in SNocs**, to get also shared libs execute snocs with `shared=1`
 * `--build-static-only` build as static library only
- * by default the build is static: `shared=0` **in SNocs**
+  * by default the build is static: `shared=0` **in SNocs**
 * `--more-warnings` enables most of Clang's/GCC's warning flags
- * exactly the same flag available **in SNocs**
+  * exactly the same flag available **in SNocs**
 * `--no-compiler-check` disable compiler version check
- * not implemented **in SNocs**
+  * not implemented **in SNocs**
 * `--warnings-as-errors` enables `-Werror`
  * exactly the same flag available **in SNocs**
 
