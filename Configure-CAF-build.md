@@ -96,4 +96,5 @@ The configure script has a lot of options which help you to customize your build
 * `--with-erlc=FILE` path to erlc executable
 * `--with-charmc=FILE` path to charm++ compiler
 * `--with-salsa=FILE` path to salsa compiler
+
 **No benchmarks implemented in SNocs build**
