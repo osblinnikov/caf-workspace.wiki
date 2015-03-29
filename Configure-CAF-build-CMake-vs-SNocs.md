@@ -52,7 +52,7 @@ The configure script has a lot of options which help you to customize your build
 * `--no-memory-management` build without memory management
  *  **in Snocs** `cflag=-fsanitize=address cflag=-fno-omit-frame-pointer`
 * `--no-examples` build without examples
- *  **in Snocs** to skip any any project set `without=PROJECT_NAME` for examples `without=*libcaf_examples`, * is necessary for correct filtering project names like `NAME_libcaf_examples`
+ *  **in Snocs** to skip any project set `without=PROJECT_NAME` for examples `without=*libcaf_examples`, * is necessary for correct filtering project names like `NAME_libcaf_examples`
 * `--no-qt-examples` build without Qt examples
  * `without=qt_group_chat`  **in SNocs**
 * `--no-protobuf-examples` build without Google Protobuf examples
