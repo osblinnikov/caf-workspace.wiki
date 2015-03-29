@@ -50,44 +50,44 @@ The configure script has a lot of options which help you to customize your build
 
 ### Disable Features
 * `--no-memory-management` build without memory management
- * in Snocs `cflag=-fsanitize=address cflag=-fno-omit-frame-pointer`
+ *  **in Snocs** `cflag=-fsanitize=address cflag=-fno-omit-frame-pointer`
 * `--no-examples` build without examples
- * in Snocs to skip any any project set `without=PROJECT_NAME` for examples `without=*libcaf_examples`, * is necessary for correct filtering project names like `NAME_libcaf_examples`
+ *  **in Snocs** to skip any any project set `without=PROJECT_NAME` for examples `without=*libcaf_examples`, * is necessary for correct filtering project names like `NAME_libcaf_examples`
 * `--no-qt-examples` build without Qt examples
- * `without=qt_group_chat` in SNocs
+ * `without=qt_group_chat`  **in SNocs**
 * `--no-protobuf-examples` build without Google Protobuf examples
- * `without=protobuf_broker` in SNocs
+ * `without=protobuf_broker`  **in SNocs**
 * `--no-curl-examples` build without libcurl examples
- * `without=curl_fuse` in SNocs
+ * `without=curl_fuse`  **in SNocs**
 * `--no-unit-tests` build without unit tests
- * `without=*libcaf_unit_testing` in SNocs
+ * `without=*libcaf_unit_testing`  **in SNocs**
 * `--no-opencl` build without opencl
- * `without=*opencl` in SNocs
+ * `without=*opencl`  **in SNocs**
 * `--no-nexus` build without nexus
- * `without=nexus` in SNocs
+ * `without=nexus` **in SNocs**
 * `--no-cash` build without shell (cash)
- * `without=cash` in SNocs
+ * `without=cash` **in SNocs**
 * `--no-benchmarks` build without benchmarks
- * No benchmarks is implemented with SNocs
+ * No benchmarks is implemented  **in SNocs**
 * `--no-riac` build without riac
- * `without=libcaf_riac` in SNocs
+ * `without=libcaf_riac` **in SNocs**
 
 ### Debugging
 * `--with-runtime-checks` build with requirement checks at runtime
- * `define=CAF_ENABLE_RUNTIME_CHECKS` in SNocs
+ * `define=CAF_ENABLE_RUNTIME_CHECKS` **in SNocs**
 * `--with-log-level=LVL` build with debugging output
  * `ERROR`
-  * `define="CAF_LOG_LEVEL=0" define="LOG_LEVEL_STR=\"ERROR\""` in SNocs
+  * `define="CAF_LOG_LEVEL=0" define="LOG_LEVEL_STR=\"ERROR\""` **in SNocs**
  * `WARNING`
-  * `define="CAF_LOG_LEVEL=1" define="LOG_LEVEL_STR=\"WARNING\""` in SNocs
+  * `define="CAF_LOG_LEVEL=1" define="LOG_LEVEL_STR=\"WARNING\""` **in SNocs**
  * `INFO`
-  * `define="CAF_LOG_LEVEL=2" define="LOG_LEVEL_STR=\"INFO\""` in SNocs
+  * `define="CAF_LOG_LEVEL=2" define="LOG_LEVEL_STR=\"INFO\""` **in SNocs**
  * `DEBUG`
-  * `define="CAF_LOG_LEVEL=3" define="LOG_LEVEL_STR=\"DEBUG\""` in SNocs
+  * `define="CAF_LOG_LEVEL=3" define="LOG_LEVEL_STR=\"DEBUG\""` **in SNocs**
  * `TRACE`
-  * `define="CAF_LOG_LEVEL=4" define="LOG_LEVEL_STR=\"TRACE\""` in SNocs
+  * `define="CAF_LOG_LEVEL=4" define="LOG_LEVEL_STR=\"TRACE\""` **in SNocs**
 * `--with-address-sanitizer` build with address sanitizer if available
-  * `cflag=-fsanitize=address cflag=-fno-omit-frame-pointer` in SNocs
+  * `cflag=-fsanitize=address cflag=-fno-omit-frame-pointer` **in SNocs**
 
 ### Benchmark Suite Options
 * `--with-javac=File` path to java compiler
