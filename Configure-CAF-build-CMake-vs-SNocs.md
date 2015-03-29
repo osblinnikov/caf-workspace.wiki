@@ -68,7 +68,7 @@ The configure script has a lot of options which help you to customize your build
 * `--no-cash` build without shell (cash)
  * `without=cash` **in SNocs**
 * `--no-benchmarks` build without benchmarks
- * No benchmarks is implemented  **in SNocs**
+ * No benchmarks are implemented  **in SNocs**
 * `--no-riac` build without riac
  * `without=libcaf_riac` **in SNocs**
 
@@ -97,4 +97,4 @@ The configure script has a lot of options which help you to customize your build
 * `--with-charmc=FILE` path to charm++ compiler
 * `--with-salsa=FILE` path to salsa compiler
 
-**No benchmarks implemented in SNocs build**
+**No benchmarks are implemented in SNocs build**
