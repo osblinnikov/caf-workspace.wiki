@@ -1,11 +1,11 @@
 The configure script has a lot of options which help you to customize your build. This is the list of all configure options available in CMake and their analogues in SNocs (configuration options for CMake can be found [here](https://github.com/actor-framework/actor-framework/wiki/Configure-options))
 
-* [[Build Options| Configure options#build-options]]
-* [[Installation Directories | Configure options#installation-directories]]
-* [[Optional Features | Configure options#optional-features]]
-* [[Disable Features | Configure options#disable-features]]
-* [[Debugging | Configure options#debugging]]
-* [[Benchmark Suite Options | Configure options#benchmark-suite-options]]
+* [[Build Options| Configure CAF build CMake vs SNocs#build-options]]
+* [[Installation Directories | Configure CAF build CMake vs SNocs#installation-directories]]
+* [[Optional Features | Configure CAF build CMake vs SNocs#optional-features]]
+* [[Disable Features | Configure CAF build CMake vs SNocs#disable-features]]
+* [[Debugging | Configure CAF build CMake vs SNocs#debugging]]
+* [[Benchmark Suite Options | Configure CAF build CMake vs SNocs#benchmark-suite-options]]
  
 ### Build Options
 * `--generator=GENERATOR` set CMake generator. No analogue in SNocs now, for building in IDE you need to create `Makefiles project` and specify the build arguments for [snocs](https://github.com/osblinnikov/snocs)
