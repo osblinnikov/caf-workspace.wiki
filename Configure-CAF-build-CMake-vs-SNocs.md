@@ -46,7 +46,7 @@ The configure script has a lot of options which help you to customize your build
  * **for SNocs** set the `SNOCS_INSTALL_BIN_PATH` and `SNOCS_INSTALL_LIB_PATH` environment variables
 ### Optional Features
 * `--enable-perftools` build with Google perftools
- * **Support is coming in SNocs**
+ * **not implemented in SNocs**
 
 ### Disable Features
 * `--no-memory-management` build without memory management
