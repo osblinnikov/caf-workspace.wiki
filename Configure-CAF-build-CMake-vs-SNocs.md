@@ -8,7 +8,7 @@ The configure script has a lot of options which help you to customize your build
 * [[Benchmark Suite Options | Configure options#benchmark-suite-options]]
  
 ### Build Options
-* `--generator=GENERATOR` set CMake generator. No analogue in SNocs now, for building in IDE you need to create `Makefiles project` and specify the build arguments for (snocs)[https://github.com/osblinnikov/snocs]
+* `--generator=GENERATOR` set CMake generator. No analogue in SNocs now, for building in IDE you need to create `Makefiles project` and specify the build arguments for [snocs](https://github.com/osblinnikov/snocs)
 * `--build-type=TYPE` set CMake build type (Default: `RelWithDebInfo`). 
  * `Debug` debugging flags enabled
    * `configuration=Debug` **in SNocs**
