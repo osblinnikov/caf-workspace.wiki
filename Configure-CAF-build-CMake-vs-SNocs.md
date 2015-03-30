@@ -13,11 +13,11 @@ The configure script has a lot of options which help you to customize your build
  * `Debug` debugging flags enabled
    * `configuration=Debug` **in SNocs**
  * `MinSizeRel` minimal output size
-   * `configuration=Debug cflag=-Os` **in SNocs**
+   * `configuration=Debug cppflag=-Os` **in SNocs**
  * `Release` optimizations on, debugging off
-   * `configuration=Release cflag=-O3` **in SNocs**
+   * `configuration=Release cppflag=-O3` **in SNocs**
  * `RelWithDebInfo` release flags plus debugging
-   * `configuration=Debug cflag=-O2` **in SNocs**
+   * `configuration=Debug cppflag=-O2` **in SNocs**
 * `--build-dir=DIR` place build files in given directory (Default: `build`)
   * **In SNocs** all object files stored in separated `*.tmp` directories along with the source code
 * `--bin-dir=DIR` executable directory (Default: `build/bin`)
@@ -87,7 +87,7 @@ The configure script has a lot of options which help you to customize your build
  * `TRACE`
    * `define="CAF_LOG_LEVEL=4" define="LOG_LEVEL_STR=\"TRACE\""` **in SNocs**
 * `--with-address-sanitizer` build with address sanitizer if available
-  * `cflag=-fsanitize=address cflag=-fno-omit-frame-pointer` **in SNocs**
+  * `cppflag=-fsanitize=address cppflag=-fno-omit-frame-pointer` **in SNocs**
 
 ### Benchmark Suite Options
 * `--with-javac=File` path to java compiler
