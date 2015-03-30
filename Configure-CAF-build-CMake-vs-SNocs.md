@@ -25,21 +25,21 @@ The configure script has a lot of options which help you to customize your build
 * `--lib-dir=DIR` library directory (Default: `build/lib`)
   * `SNOCS_INSTALL_LIB_PATH` environment variable **in SNocs** (Default: `build/lib`)
 * `--with-clang=FILE` path to clang++ executable
-  * **The support is coming in SNocs**
+  * `compiler=clangpp compiler_path=FULL_PATH_TO_CLANG++` **in SNocs**
 * `--with-gcc=FILE` path to g++ executable
-  * `compiler=FILE` **in SNocs**
+  * `compiler=gpp compiler_path=FULL_PATH_TO_G++` **in SNocs**
 * `--dual-build` build using both gcc and clang
-  * execute the build twice with gcc and clang compilers **in SNocs**
+  * execute the build twice with gpp and clangpp compiler options **in SNocs**
 * `--build-static` build as static and shared library
   * by default the build is static `shared=0` **in SNocs**, to get also shared libs execute snocs with `shared=1`
 * `--build-static-only` build as static library only
   * by default the build is static: `shared=0` **in SNocs**
 * `--more-warnings` enables most of Clang's/GCC's warning flags
-  * exactly the same flag available **in SNocs**
+  * exactly the same flag `--more-warnings` available **in SNocs**
 * `--no-compiler-check` disable compiler version check
   * **not implemented in SNocs**
 * `--warnings-as-errors` enables `-Werror`
- * exactly the same flag available **in SNocs**
+ * exactly the same flag `--warnings-as-errors` available **in SNocs**
 
 ### Installation Directories
 * `--prefix=PREFIX` installation directory (Default: `/usr/local`)
@@ -50,27 +50,27 @@ The configure script has a lot of options which help you to customize your build
 
 ### Disable Features
 * `--no-memory-management` build without memory management
- *  **in Snocs** `cflag=-fsanitize=address cflag=-fno-omit-frame-pointer`
+ *  **in Snocs** `cppflag=-fsanitize=address cppflag=-fno-omit-frame-pointer`
 * `--no-examples` build without examples
- *  **in Snocs** to skip any project set `without=PROJECT_NAME` for examples `without=*libcaf_examples`, * is necessary for correct filtering project names like `NAME_libcaf_examples`
+ *  **in Snocs** to skip any project set `--no-PROJECT_NAME` or  `without=PROJECT_NAME` for examples `without=*libcaf_examples`, * is necessary for correct filtering project names like `NAME_libcaf_examples`
 * `--no-qt-examples` build without Qt examples
- * `without=qt_group_chat`  **in SNocs**
+ * `--no-qt_group_chat` or `without=qt_group_chat`  **in SNocs**
 * `--no-protobuf-examples` build without Google Protobuf examples
- * `without=protobuf_broker`  **in SNocs**
+ * `--no-protobuf_broker` or `without=protobuf_broker`  **in SNocs**
 * `--no-curl-examples` build without libcurl examples
- * `without=curl_fuse`  **in SNocs**
+ * `--no-curl_fuse` or `without=curl_fuse`  **in SNocs**
 * `--no-unit-tests` build without unit tests
- * `without=*libcaf_unit_testing`  **in SNocs**
+ * `--no-*unit_test` or `without=*unit_test`  **in SNocs**
 * `--no-opencl` build without opencl
- * `without=*opencl`  **in SNocs**
+ * `--no-*opencl` or `without=*opencl`  **in SNocs**
 * `--no-nexus` build without nexus
- * `without=nexus` **in SNocs**
+ * `--no-nexus` or `without=nexus` **in SNocs**
 * `--no-cash` build without shell (cash)
- * `without=cash` **in SNocs**
+ * `--no-cash` or `without=cash` **in SNocs**
 * `--no-benchmarks` build without benchmarks
- * No benchmarks are implemented  **in SNocs**
+ * **No benchmarks are implemented in SNocs**
 * `--no-riac` build without riac
- * `without=libcaf_riac` **in SNocs**
+ * `--no-libcaf_riac` or `without=libcaf_riac` **in SNocs**
 
 ### Debugging
 * `--with-runtime-checks` build with requirement checks at runtime
