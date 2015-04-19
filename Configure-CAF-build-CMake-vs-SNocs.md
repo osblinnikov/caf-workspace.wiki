@@ -13,7 +13,7 @@ The configure script has a lot of options which help you to customize your build
  * `Debug` debugging flags enabled
    * `configuration=Debug` **in SNocs**
  * `MinSizeRel` minimal output size
-   * `configuration=Debug cppflag=-Os` **in SNocs**
+   * `configuration=Release cppflag=-Os` **in SNocs**
  * `Release` optimizations on, debugging off
    * `configuration=Release cppflag=-O3` **in SNocs**
  * `RelWithDebInfo` release flags plus debugging
